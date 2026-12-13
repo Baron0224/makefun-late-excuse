@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/Baron0224/makefun-late-excuse/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/leaderboard)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/Baron0224/makefun-late-excuse/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 
-One deadpan line: an 11-minute apology to a mannequin, delivered in front of three shoppers because breaking character was not an option.
+One deadpan line: counted as number 17 by a tour guide and marched to the gift shop behind her little flag, because correcting her felt rude.
 
 ## Run it
 
